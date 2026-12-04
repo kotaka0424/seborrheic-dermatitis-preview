@@ -1,0 +1,47 @@
+{
+ "rosacea": {
+  "id": 894,
+  "url": "/adult/case_rosacea/",
+  "base_sha": "445dde27b138dd0cff199a5b6bf57261a333f13f99938087355fb6de9baba80c",
+  "edits": [
+   {
+    "old": "<h3 class=\"title_type\"><span>脂漏性皮膚炎</span></h3>\r\n<p>脂漏性皮膚炎は、酒さと同じように",
+    "new": "<h3 class=\"title_type\"><span>脂漏性皮膚炎</span></h3>\r\n<p class=\"mgn_btm10\">脂漏性皮膚炎は、酒さと同じように"
+   },
+   {
+    "old": "症状がよく現れます。\r\n</p>\r\n <!--end div#box--></div>",
+    "new": "症状がよく現れます。\r\n</p>\r\n<p><b class=\"case_link_btn\"><a href=\"/adult/seborrheic_dermatitis/\">脂漏性皮膚炎について<i class=\"fas fa-angle-right\"></i></a></b></p>\r\n <!--end div#box--></div>"
+   },
+   {
+    "old": "<p class=\"case_txt\">思春期から大人まで悩む皮膚疾患。適切な治療で改善可能です。</p></a></li>\r\n</ul>\r\n<p class=\"mgn_btm10 txt_700\">関連する治療・お薬</p>",
+    "new": "<p class=\"case_txt\">思春期から大人まで悩む皮膚疾患。適切な治療で改善可能です。</p></a></li>\r\n<li><a href=\"/adult/seborrheic_dermatitis/\"><h3 class=\"case_title\">脂漏性皮膚炎</h3>\r\n<p class=\"case_img\"><img decoding=\"async\" src=\"https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_thumbnail.webp\" alt=\"脂漏性皮膚炎\"/></p>\r\n<p class=\"case_txt\">皮脂の多い頭皮や顔に、赤みやフケのような皮むけが繰り返し現れる皮膚炎です。</p></a></li>\r\n</ul>\r\n<p class=\"mgn_btm10 txt_700\">関連する治療・お薬</p>"
+   }
+  ]
+ },
+ "infant": {
+  "id": 1333,
+  "url": "/child/case_c_infantileeczema/",
+  "base_sha": "4ae4c65411cb15c9cb7731586818a6e73d83058a2a97df21a88de33df2cdede6",
+  "edits": [
+   {
+    "old": "あせもや新生児ニキビ、脂漏性湿疹、アトピー性皮膚炎と確定診断されていない",
+    "new": "あせもや新生児ニキビ、<b class=\"case_link_btn\"><a href=\"/adult/seborrheic_dermatitis/\">脂漏性湿疹</a></b>、アトピー性皮膚炎と確定診断されていない"
+   },
+   {
+    "old": "<p class=\"case_txt\">特定の食品が原因の皮膚や消化器症状。診断と指導が重要です。</p></a></li>\r\n</ul>",
+    "new": "<p class=\"case_txt\">特定の食品が原因の皮膚や消化器症状。診断と指導が重要です。</p></a></li>\r\n<li><a href=\"/adult/seborrheic_dermatitis/\"><h3 class=\"case_title\">脂漏性皮膚炎</h3>\r\n<p class=\"case_img\"><img decoding=\"async\" src=\"https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_thumbnail.webp\" alt=\"脂漏性皮膚炎\"/></p>\r\n<p class=\"case_txt\">皮脂の多い頭皮や顔に、赤みやフケのような皮むけが繰り返し現れる皮膚炎です。</p></a></li>\r\n</ul>"
+   }
+  ]
+ },
+ "kansen": {
+  "id": 890,
+  "url": "/adult/case_kansen/",
+  "base_sha": "3ff0f4ca655ea1597a58c0e9bfd52798b31c3ea46d8a1eedcab8ce8a102a57a8",
+  "edits": [
+   {
+    "old": "<p class=\"case_txt\">メラニンが作られなくなり、皮膚に白い斑点が現れる後天性の疾患です。</p></a></li>\r\n</ul>\r\n<p class=\"mgn_btm10 txt_700\">関連する治療・お薬</p>",
+    "new": "<p class=\"case_txt\">メラニンが作られなくなり、皮膚に白い斑点が現れる後天性の疾患です。</p></a></li>\r\n<li><a href=\"/adult/seborrheic_dermatitis/\"><h3 class=\"case_title\">脂漏性皮膚炎</h3>\r\n<p class=\"case_img\"><img decoding=\"async\" src=\"https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_thumbnail.webp\" alt=\"脂漏性皮膚炎\"/></p>\r\n<p class=\"case_txt\">皮脂の多い頭皮や顔に、赤みやフケのような皮むけが繰り返し現れる皮膚炎です。</p></a></li>\r\n</ul>\r\n<p class=\"mgn_btm10 txt_700\">関連する治療・お薬</p>"
+   }
+  ]
+ }
+}
