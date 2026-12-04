@@ -1,0 +1,243 @@
+<div class="inside_title_wrap">
+<h1 class="con_title mgn_btm0" data-label="SEBORRHEIC DERMATITIS">脂漏性皮膚炎</h1>
+<div class="breadcrumb_wrap">
+<div class="contents">
+<ul class="breadcrumb">
+<li><a href="/">ホーム</a></li>
+<li><a href="/adult/">一般皮膚科</a></li>
+<li>脂漏性皮膚炎</li>
+</ul>
+<!--end div#contents--></div>
+<!--end div#breadcrumb_wrap--></div>
+<!--end div#inside_title_wrap--></div>
+
+<div class="inside_outside_top shorei_smttxt_wrap">
+<div class="contents">
+<figure class="medical_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_01.webp" alt="頭皮のかゆみを気にする男性の画像"></figure>
+</div>
+<div class="contents">
+
+<div class="box">
+<h2 class="inside_headline">当院の脂漏性皮膚炎治療の特長</h2>
+<ul class="common_list">
+<li>皮膚科専門医が診察し、乾癬や酒さ、アトピー性皮膚炎、かぶれなど、<span class="marker">見た目の似た病気と見分けたうえで</span>治療方針を決めています。</li>
+<li>原因の一つであるマラセチア菌を抑える<span class="marker">抗真菌外用薬</span>や、炎症の強さに合わせてステロイド外用薬や内服薬を組み合わせて治療を行っています。</li>
+<li>頭皮にはローション、顔にはクリームなど、<span class="marker">部位に合わせて塗りやすいお薬</span>を選び、無理なく治療を続けられるようにしています。</li>
+<li>再発しやすい病気のため、症状が落ち着いた後も、<span class="marker">洗髪・洗顔の方法や生活習慣</span>など、再発を防ぐためのアドバイスを行っています。</li>
+</ul>
+<!--end div#box--></div>
+
+<ul class="pagenav">
+<li><a href="#case05">症状</a></li>
+<li><a href="#case02">鑑別疾患</a></li>
+<li><a href="#case01">原因</a></li>
+<li><a href="#case03">治療</a></li>
+<li><a href="#case06">予防法</a></li>
+<li><a href="#case04">Q&amp;A</a></li>
+</ul>
+
+<div class="box">
+<h2 class="inside_headline">脂漏性皮膚炎とは</h2>
+<div class="contents">
+<figure class="medical_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_02.webp" alt="額の生え際の赤みを気にする男性の画像"></figure>
+</div>
+<p class="mgn_btm10">脂漏性皮膚炎（しろうせいひふえん）とは、頭皮や顔、胸など皮脂の分泌が多い部位に、<span class="marker">赤みやかゆみ、フケのような皮むけ</span>が生じる皮膚の病気です。皮膚に常在するカビ（真菌）の一種である<span class="marker">マラセチア菌が関わっている</span>と考えられており、生後まもない乳児と、思春期以降の大人に多くみられます。人にうつる病気ではありません。</p>
+<p>乳児の脂漏性皮膚炎は<span class="marker">成長とともに自然に治まる</span>ことがほとんどですが、大人の脂漏性皮膚炎は、良くなったり悪くなったりを<span class="marker">繰り返しやすい</span>ことが特徴です。単なるフケ症や乾燥肌と思って放置したり、自己判断で市販薬を使い続けたりすると、症状が長引くこともあるため、気になる症状がある際は早めにご相談ください。</p>
+<!--end div#box--></div>
+
+<div class="box" id="case05">
+<h2 class="inside_headline">脂漏性皮膚炎の症状</h2>
+<p class="mgn_btm30_20">脂漏性皮膚炎の症状は、皮脂の分泌が多い部位に、赤みと、フケのような皮むけ（鱗屑）が現れることです。かゆみは軽いことが多いものの、強いかゆみを伴う場合もあります。発症する年齢によって、大きく<span class="marker">「乳児型」と「成人型」</span>の2つに分けられます。</p>
+
+<h3 class="title_line">乳児型</h3>
+<div class="contents">
+<figure class="medical_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_03.webp" alt="頭皮に脂漏性皮膚炎ができている乳児の画像"></figure>
+</div>
+<p class="mgn_btm10">乳児型の脂漏性皮膚炎（乳児脂漏性皮膚炎）は、<span class="marker">生後2〜4週頃から現れ始め</span>、生後3か月頃までの乳児に多くみられます。乳児期は一時的に皮脂の分泌が盛んになり、その背景には出生前に母体から受けたホルモンの影響も考えられています。頭皮や額、眉毛、耳のまわりなどに<span class="marker">黄色っぽいかさぶたのようなフケ</span>が付いたり、赤いブツブツができたりします。</p>
+<p class="mgn_btm10">かゆみはほとんどなく、<span class="marker">多くは数週間から数か月で改善</span>し、1歳頃までに自然に治まります。こびりついたかさぶたは<span class="marker">無理にはがさず</span>、ベビーオイルなどでやわらかくした後に、ベビーシャンプーでやさしく洗い流しましょう。赤みやジュクジュクが強い場合や、なかなか良くならない場合は、アトピー性皮膚炎などとの区別も必要になるため、皮膚科にご相談ください。</p>
+<p class="mgn_btm30_20"><b class="case_link_btn"><a href="/child/case_c_infantileeczema/">乳児湿疹について<i class="fas fa-angle-right"></i></a></b></p>
+
+<h3 class="title_line">成人型</h3>
+<p class="mgn_btm30_20">成人型の脂漏性皮膚炎は、皮脂の分泌が活発になる思春期以降に発症し、特に男性に多くみられます。乳児型と違って<span class="marker">自然に治りにくく</span>、季節の変わり目や、ストレス・疲れがたまったときなどに悪化しやすいため、<span class="marker">長く付き合っていく必要がある</span>病気です。ここでは、特に症状が出やすい顔と頭皮について説明します。</p>
+
+<h4 class="title_type"><span>顔の脂漏性皮膚炎</span></h4>
+<p class="mgn_btm20">顔では、眉毛や眉間、小鼻のわき、鼻と頬の境目、髪の生え際など、<span class="marker">皮脂の分泌が多い部位</span>に症状が出やすくなります。</p>
+<h5 class="mgn_btm10 txt_700">軽症の場合</h5>
+<p class="mgn_btm20">皮膚がうっすらと赤くなり、<span class="marker">粉をふいたような細かい皮むけ</span>がみられます。かゆみはないか、あっても軽いことがほとんどです。乾燥肌や化粧品による肌荒れと<span class="marker">見分けがつきにくく</span>、気づかないうちに長引いていることもあります。</p>
+<h5 class="mgn_btm10 txt_700">重症の場合</h5>
+<p class="isotretinoin_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_face.webp" alt="顔の脂漏性皮膚炎の重症例のイラスト。額や眉、鼻のまわりが赤くなり、フケのようなものが付いている"></p>
+<p class="mgn_btm30_20">赤みがはっきりとして<span class="marker">額や鼻、そのまわりへと広がり</span>、<span class="marker">黄色っぽくベタついたフケのようなもの</span>（鱗屑・りんせつ）が付くようになります。かゆみやヒリヒリ感を伴うことも多く、まぶたの縁に炎症が起こることもあります。メイクがのりにくくなるなど、日常生活でも気になりやすくなります。</p>
+
+<h4 class="title_type"><span>頭部の脂漏性皮膚炎</span></h4>
+<p class="mgn_btm20">頭部では、頭皮全体のほか、<span class="marker">髪の生え際や耳の後ろ、えり足</span>などに症状が出やすくなります。</p>
+<h5 class="mgn_btm10 txt_700">軽症の場合</h5>
+<p class="mgn_btm20"><span class="marker">フケが増える</span>ことが主な症状です。乾燥した細かいフケのこともあれば、脂っぽく湿ったフケのこともあり、頭皮にかゆみを感じることもあります。<span class="marker">毎日洗髪していてもフケが減らない</span>場合は、脂漏性皮膚炎の可能性があります。</p>
+<h5 class="mgn_btm10 txt_700">重症の場合</h5>
+<p class="isotretinoin_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_head.webp" alt="頭部の脂漏性皮膚炎の重症例のイラスト。髪の生え際や耳の後ろが赤くなり、頭部にフケが付いている"></p>
+<p class="mgn_btm30_20">頭皮の赤みが強くなり、髪の生え際や耳の後ろ、えり足にまで<span class="marker">赤みが広がります</span>。黄色っぽい<span class="marker">かさぶたのような厚いフケ</span>が付きます。かゆみが強くなることもあり、かき壊すとジュクジュクしたり、細菌が感染したりすることがあります。</p>
+
+<h3 class="title_line">脂漏性皮膚炎の症状が出やすい部位</h3>
+<p class="acne_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_sites.webp" alt="脂漏性皮膚炎ができやすい部位を示したイラスト。頭皮、髪の生え際、眉間・眉毛、鼻のわき、耳の中・後ろ、えり足、胸の中央、背中の中央、わきの下"></p>
+<p class="mgn_btm20">脂漏性皮膚炎は、皮脂を分泌する<span class="marker">皮脂腺が多い部位</span>に現れやすいことが特徴です。主に次のような部位にみられます。</p>
+<ul class="common_list mgn_btm20">
+<li>頭皮・髪の生え際・えり足</li>
+<li>眉毛・眉間</li>
+<li>小鼻のわき・鼻と頬の境目</li>
+<li>耳の中・耳の後ろ</li>
+<li>胸の中央・背中の中央</li>
+<li>わきの下</li>
+</ul>
+<p>複数の部位に同時に症状が出ることも少なくありません。頭皮と顔など、<span class="marker">離れた部位に同じような症状</span>がある場合は、脂漏性皮膚炎の可能性があるため、皮膚科を受診してください。</p>
+<!--end div#box--></div>
+
+<div class="box" id="case02">
+<h2 class="inside_headline">脂漏性皮膚炎の鑑別疾患（似た病気）</h2>
+<p class="mgn_btm20">脂漏性皮膚炎と見た目がよく似た皮膚の病気には、次のようなものがあります。病気によって治療方法が異なるため、<span class="marker">自己判断せずに皮膚科で診断を受ける</span>ことが大切です。</p>
+<h3 class="title_type"><span>乾癬</span></h3>
+<p class="mgn_btm10">皮膚が赤く盛り上がり、その上に銀白色の厚いフケのようなものが付いて、ポロポロとはがれ落ちる病気です。頭皮や髪の生え際にできると脂漏性皮膚炎とよく似ていますが、乾癬は<span class="marker">赤みの境目がはっきりしている</span>ことや、<span class="marker">ひじ・ひざ・腰などにも症状が出やすい</span>ことが特徴です。両方の特徴をあわせ持つこともあり、専門的な見極めが必要です。</p>
+<p class="mgn_btm30_20"><b class="case_link_btn"><a href="/adult/case_kansen/">乾癬について<i class="fas fa-angle-right"></i></a></b></p>
+<h3 class="title_type"><span>酒さ</span></h3>
+<p class="mgn_btm10">顔の赤みやほてり、ニキビのような赤いブツブツが続く病気です。脂漏性皮膚炎と同じように顔が赤くなりますが、酒さは鼻や頬など顔の中心部が赤くなり、<span class="marker">細い血管が浮き出て見える</span>ことが特徴で、<span class="marker">フケのような皮むけはあまりみられません</span>。寒暖差や飲酒、紫外線などで赤みが強くなる傾向があります。</p>
+<p class="mgn_btm30_20"><b class="case_link_btn"><a href="/adult/case_rosacea/">赤ら顔・酒さについて<i class="fas fa-angle-right"></i></a></b></p>
+<h3 class="title_type"><span>アトピー性皮膚炎</span></h3>
+<p class="mgn_btm10">かゆみの強い湿疹が、良くなったり悪くなったりを繰り返す病気です。顔や頭皮にも症状が出るため脂漏性皮膚炎と似ていますが、アトピー性皮膚炎は<span class="marker">かゆみが強く</span>、ひじやひざの内側、首まわりなどにも湿疹ができやすいことが特徴です。特に乳児では、<span class="marker">乳児脂漏性皮膚炎との区別が難しい</span>ことがあります。</p>
+<p class="mgn_btm30_20"><b class="case_link_btn"><a href="/adult/case_atopic/">アトピー性皮膚炎について<i class="fas fa-angle-right"></i></a></b></p>
+<h3 class="title_type"><span>シャンプーによるかぶれ（接触皮膚炎）</span></h3>
+<p class="mgn_btm30_20">シャンプーやトリートメント、ヘアカラー、整髪料などの成分による刺激やアレルギーで起こるかぶれです。頭皮や髪の生え際、耳のまわり、首すじなど、<span class="marker">製品が触れた部位</span>に赤みやかゆみが出ます。新しく使い始めた製品だけでなく、<span class="marker">長く使っている製品が原因になる</span>場合もあります。原因となる製品の<span class="marker">使用をやめると改善する</span>ため、使用しているヘアケア製品を確認することが大切です。</p>
+<h3 class="title_type"><span>頭部白癬（しらくも）</span></h3>
+<p>水虫の原因と同じ白癬菌（カビの一種）が頭皮に感染して起こる病気で、「しらくも」とも呼ばれます。フケのような皮むけやかゆみが出るため脂漏性皮膚炎と似ていますが、<span class="marker">一部の髪が抜けたり、短く切れたり</span>することがあります。フケに加えてこのような症状がある場合は、<span class="marker">頭部白癬など別の病気との区別が必要</span>です。湿疹と思ってステロイド外用薬を塗り続けると悪化することもあるため、自己判断で市販薬を使わず、皮膚科を受診してください。</p>
+<!--end div#box--></div>
+
+<div class="box" id="case01">
+<h2 class="inside_headline">脂漏性皮膚炎の原因</h2>
+<div class="contents">
+<figure class="medical_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_04.webp" alt="肩に落ちたフケを気にする男性の画像"></figure>
+</div>
+<p class="mgn_btm20">脂漏性皮膚炎の明確な原因はわかっていませんが、皮膚の常在菌である<span class="marker">マラセチア菌と皮脂が深く関わっている</span>と考えられています。そのほか、下記のようなさまざまな要因が重なって発症すると考えられています。</p>
+<h3 class="title_type"><span>皮脂成分の異常</span></h3>
+<p class="mgn_btm30_20">脂漏性皮膚炎は、皮脂を分泌する皮脂腺が多い部位に起こりやすい病気です。ただし、皮脂の量が多い人が必ず発症するわけではなく、皮脂の量そのものは正常であることも少なくありません。皮脂に含まれる<span class="marker">成分のバランスの変化</span>が、皮膚に炎症を起こしやすくしていると考えられています。</p>
+<h3 class="title_type"><span>マラセチア菌</span></h3>
+<p class="mgn_btm30_20">マラセチア菌は、健康な人の皮膚にも存在するカビ（真菌）の一種で、<span class="marker">皮脂をエサにして増えます</span>。マラセチア菌が皮脂を分解するときにできる<span class="marker">脂肪酸が皮膚を刺激</span>し、炎症を起こすことで、赤みやフケが生じると考えられています。マラセチア菌を抑える抗真菌薬で症状が改善することからも、発症に深く関わっていると考えられています。</p>
+<h3 class="title_type"><span>皮脂分泌とホルモンの関係</span></h3>
+<p class="mgn_btm30_20">皮脂の分泌はホルモンの影響を受けています。男性ホルモンには<span class="marker">皮脂の分泌を増やす</span>はたらきがあり、思春期以降や男性に脂漏性皮膚炎が多くみられる一因と考えられています。また、乳児期は一時的に皮脂の分泌が盛んになります。その背景には、<span class="marker">出生前に母体から受けたホルモンの影響</span>も考えられています。</p>
+<h3 class="title_type"><span>ビタミン不足</span></h3>
+<p class="mgn_btm30_20">ビタミンB2やビタミンB6は、皮膚の新陳代謝に関わる栄養素です。偏った食事や過度な飲酒などによって<span class="marker">ビタミンB群が不足</span>したり、体内でうまく使われなかったりすると、<span class="marker">脂漏性皮膚炎のような皮膚炎</span>が起こることがあります。</p>
+<h3 class="title_type"><span>皮膚の乾燥</span></h3>
+<p class="mgn_btm30_20">皮膚が乾燥すると、外からの刺激を防ぐ<span class="marker">バリア機能が低下</span>し、炎症が起こりやすくなります。<span class="marker">寒く空気が乾燥する季節</span>には、症状が悪化することがあります。洗顔時は強くこすらず、乾燥が気になるときは刺激の少ない保湿剤を使いましょう。</p>
+<h3 class="title_type"><span>その他</span></h3>
+<p>精神的な<span class="marker">ストレスや睡眠不足、疲れ</span>、季節の変わり目の気温・湿度の変化なども、脂漏性皮膚炎を悪化させる要因になります。また、洗浄料のすすぎ残しや、洗いすぎ・こすりすぎによる刺激も、症状に影響することがあります。まれに、パーキンソン病などの神経の病気や、免疫力が低下する病気に伴って、<span class="marker">脂漏性皮膚炎が重くなる</span>こともあります。</p>
+<!--end div#box--></div>
+
+<div class="box" id="case03">
+<h2 class="inside_headline">脂漏性皮膚炎の治療</h2>
+<div class="contents">
+<figure class="medical_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/01/medicalexam_03.webp" alt="脂漏性皮膚炎の診察風景"></figure>
+</div>
+<p class="mgn_btm30_20">脂漏性皮膚炎は、適切な治療を行うことで症状を抑えることができます。ただし、体質や生活習慣が関わっているため再発しやすく、症状が落ち着いた後も、<span class="marker">良い状態を保つこと</span>が大切です。当院では、症状が出ている部位や重さに合わせて、下記のような治療を行っています。</p>
+<h3 class="title_line">外用薬</h3>
+<p class="mgn_btm20">脂漏性皮膚炎の治療の中心となるのが外用薬です。症状に合わせて、次のような外用薬を使い分けたり、組み合わせたりします。</p>
+<section class="common_dl common_dl_w mgn_btm30">
+<h4>抗真菌外用薬</h4>
+<div>抗真菌外用薬は、脂漏性皮膚炎に関わる<span class="marker">マラセチア菌の増殖を抑える</span>お薬です。主にケトコナゾール（ニゾラール）のクリームやローションを使用し、1日1～2回、患部に塗布します。ステロイド外用薬に比べて副作用が少なく、再発を繰り返す場合は、症状が落ち着いた後も、<span class="marker">医師の指示に沿って抗真菌外用薬を続ける</span>ことがあります。</div>
+<h4>ステロイド外用薬</h4>
+<div>赤みやかゆみが強い場合には、<span class="marker">炎症を抑える</span>ステロイド外用薬を使用します。顔には比較的作用の穏やかなもの、頭皮には塗りやすいローションタイプなど、部位に合わせて使い分けます。長期間使い続けると、皮膚が薄くなったり、赤みが出やすくなったりする副作用が起こる場合があるため、症状が落ち着いたら<span class="marker">抗真菌外用薬などに切り替え</span>ていきます。</div>
+</section>
+<h3 class="title_line">内服薬</h3>
+<p class="mgn_btm20">外用薬に加えて、症状に応じて次のような内服薬を使用することがあります。</p>
+<section class="common_dl common_dl_w">
+<h4>抗ヒスタミン薬</h4>
+<div>かゆみが強い場合に使用します。かゆみを抑えることで、<span class="marker">かき壊しによる悪化</span>を防ぎます。眠気が出ることがあるため、車の運転などをされる方は診察時にお伝えください。</div>
+<h4>ビタミンB2・B6製剤</h4>
+<div><span class="marker">ビタミンB2・B6の不足や代謝の異常</span>が症状に関係していると考えられる場合には、外用治療に加えてビタミン剤を使用することがあります。</div>
+</section>
+<!--end div#box--></div>
+
+<div class="box" id="case06">
+<h2 class="inside_headline">脂漏性皮膚炎の予防法</h2>
+<div class="contents">
+<figure class="medical_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/12/seborrheic_dermatitis_05.webp" alt="指の腹で頭皮を洗う男性の画像"></figure>
+</div>
+<p class="mgn_btm20">脂漏性皮膚炎は再発しやすい病気のため、治療と並行して、<span class="marker">日々のスキンケアや生活習慣を見直す</span>ことが大切です。次のようなことを心がけましょう。</p>
+<h3 class="title_type"><span>皮膚を清潔にする</span></h3>
+<p class="mgn_btm30_20">脂漏性皮膚炎は、<span class="marker">毎日洗髪・洗顔していても起こります</span>。フケや皮脂を落とそうと強くこすらず、よく泡立てた洗浄料で<span class="marker">指の腹を使ってやさしく洗い</span>、洗浄料が残らないように<span class="marker">十分にすすぎ</span>ましょう。洗髪や洗顔は1日1回を目安にし、爪を立ててゴシゴシ洗ったり、1日に何度も洗ったりするのは控えましょう。かえって肌が乾燥して、悪化する原因になります。洗った後はしっかり乾かし、汗をかいたときはこまめにふき取りましょう。</p>
+<h3 class="title_type"><span>バランスの良い食事を心がける</span></h3>
+<p class="mgn_btm30_20">特定の食品を控えることで脂漏性皮膚炎の再発を予防できるかは、はっきりしていません。普段は<span class="marker">栄養バランスのよい食事</span>を心がけましょう。</p>
+<h3 class="title_type"><span>生活習慣を改善する</span></h3>
+<p>睡眠不足やストレス、疲れは、症状を悪化させる要因になります。<span class="marker">十分な睡眠</span>をとり、適度な運動やリラックスできる時間を取り入れるなど、規則正しい生活を心がけましょう。また、帽子やヘルメットなどで<span class="marker">頭皮が蒸れた状態</span>が長く続くことも悪化の原因になるため、こまめに外して汗を乾かすようにしましょう。</p>
+<!--end div#box--></div>
+
+<div id="case04">
+<h2 class="inside_headline">脂漏性皮膚炎のよくある質問</h2>
+<details class="qa-case" open>
+<summary>脂漏性皮膚炎は人にうつりますか？</summary>
+<p>脂漏性皮膚炎は、<span class="marker">人にうつる病気ではありません</span>。原因の一つと考えられているマラセチア菌は、もともと<span class="marker">誰の皮膚にもいる常在菌</span>のため、タオルや枕を共有したり、肌に触れたりしてもうつることはありません。ただし、見た目の似た頭部白癬（しらくも）は、人やペットからうつることがあります。</p>
+</details>
+<details class="qa-case">
+<summary>脂漏性皮膚炎とフケ症の違いは何ですか？</summary>
+<p>頭皮に目立った赤み（炎症）がなく、<span class="marker">フケが増える状態</span>を「フケ症」と呼び、かゆみを伴うこともあります。フケ症は、ほかの皮膚の病気がなければ、<span class="marker">脂漏性皮膚炎の軽い状態</span>と考えられています。頭皮の赤みが目立つ場合や、顔など頭皮以外にも同じような皮むけがある場合は、皮膚科を受診してください。</p>
+</details>
+<details class="qa-case">
+<summary>脂漏性皮膚炎は完治しますか？</summary>
+<p>乳児の脂漏性皮膚炎は、<span class="marker">成長とともに自然に治まる</span>ことがほとんどです。大人の脂漏性皮膚炎は、治療で症状を抑えることはできますが、体質や季節、生活習慣の影響を受けて<span class="marker">再発しやすい</span>病気です。症状が落ち着いた後も、医師の指示に沿って治療やスキンケアを続け、<span class="marker">良い状態を保つ</span>ことが大切です。</p>
+</details>
+<details class="qa-case">
+<summary>脂漏性皮膚炎で髪が抜けることはありますか？</summary>
+<p>脂漏性皮膚炎は、<span class="marker">通常は髪が抜ける原因にはなりません</span>。ただし、<span class="marker">かさぶたのような厚いフケ</span>が頭皮や髪にこびりつくほど症状が強い場合には、髪が抜けることもあります。また、フケとともに<span class="marker">髪が部分的に抜けたり、短く切れたり</span>している場合は、頭部白癬など別の病気の可能性もあるため、皮膚科を受診してください。</p>
+</details>
+<details class="qa-case">
+<summary>脂漏性皮膚炎は市販薬で治せますか？</summary>
+<p>市販のフケ・かゆみ用シャンプーや塗り薬で、症状が一時的に軽くなることもあります。ただし、脂漏性皮膚炎は乾癬や頭部白癬など見た目の似た病気が多く、<span class="marker">病気によって必要なお薬が異なります</span>。特に頭部白癬にステロイドを含む塗り薬を使うと、かえって悪化することがあります。市販薬を使っても良くならない場合や、何度も繰り返す場合は、<span class="marker">自己判断で使い続けず</span>、皮膚科を受診してください。</p>
+</details>
+<details class="qa-case">
+<summary>脂漏性皮膚炎の治療にはどのくらいの期間がかかりますか？</summary>
+<p>治療にかかる期間は、症状の重さや部位によって異なります。脂漏性皮膚炎は、一度症状が出ると、<span class="marker">年単位で良くなったり悪くなったりを繰り返す</span>ことが多い病気です。赤みやフケが落ち着いたからといってすぐに治療をやめると、再発しやすくなります。症状が落ち着いた後も、<span class="marker">塗る回数を調整しながら治療を続ける</span>など、医師の指示に沿って良い状態を保ちましょう。</p>
+</details>
+<details class="qa-case">
+<summary>ステロイド外用薬を使っても大丈夫ですか？</summary>
+<p>医師の指示どおりに使えば、心配しすぎる必要はありません。ステロイド外用薬は、赤みやかゆみが強いときに、<span class="marker">炎症を早く抑える</span>ために使用します。顔には作用の穏やかなものを選びます。また、ステロイド外用薬だけで治療すると、<span class="marker">短い期間で再発しやすい</span>ことが報告されているため、症状が落ち着いたら抗真菌外用薬に切り替えるなど、<span class="marker">長く使い続けないように調整</span>します。自己判断で塗る量や回数を変えず、気になることがあれば診察時に医師にご相談ください。</p>
+</details>
+<!--end div#case04--></div>
+<!--end div#contents--></div>
+<!--end div#inside_outside--></div>
+
+<div class="inside_outside_b_short">
+<div class="contents">
+<h2 class="inside_headline">あわせて読みたい 関連する病気・治療</h2>
+<p class="mgn_btm10 txt_700">関連する皮膚の病気</p>
+<ul class="case_flex">
+<li><a href="/adult/case_kansen/"><h3 class="case_title">乾癬（尋常性乾癬）</h3>
+<p class="case_img"><img decoding="async" src="https://ebinahifu.com/wp-content/themes/ebinahifu_theme2024/img/adult_img/case_08.png" alt="乾癬（尋常性乾癬）"></p>
+<p class="case_txt">皮膚の赤みと鱗屑を伴う慢性疾患。紫外線治療や薬物療法で管理します。</p></a></li>
+<li><a href="/adult/case_rosacea/"><h3 class="case_title">赤ら顔・酒さ</h3>
+<p class="case_img"><img decoding="async" src="https://ebinahifu.com/wp-content/themes/ebinahifu_theme2024/img/adult_img/case_11.png" alt="赤ら顔・酒さ"></p>
+<p class="case_txt">鼻や頬を中心に、赤みやほてり、毛細血管の目立ち、赤いブツブツなどがみられる慢性の皮膚疾患です。</p></a></li>
+<li><a href="/adult/case_atopic/"><h3 class="case_title">アトピー性皮膚炎</h3>
+<p class="case_img"><img decoding="async" src="https://ebinahifu.com/wp-content/uploads/2026/01/atopic_thumbnail.webp" alt="アトピー性皮膚炎"></p>
+<p class="case_txt">遺伝やアレルギーが関与する慢性疾患。近年、新薬で症状管理が進化しています。</p></a></li>
+<li><a href="/child/case_c_infantileeczema/"><h3 class="case_title">乳児湿疹</h3>
+<p class="case_img"><img decoding="async" src="https://ebinahifu.com/wp-content/themes/ebinahifu_theme2024/img/child_img/case_c_01.png" alt="乳児湿疹"></p>
+<p class="case_txt">乳児期の皮膚の乾燥や赤み。適切なケアで悪化を防ぐことが重要です。</p></a></li>
+</ul>
+<p class="case_link_btn mgn_btm30"><a href="/adult/">一般皮膚科で診療している病気の一覧を見る<i class="fas fa-angle-right"></i></a></p>
+
+<dl class="detail_info">
+<dt>（参考文献）</dt>
+<dd>
+<p class="link_line"><a href="https://www.dermatol.or.jp/dermatol/wp-content/uploads/2013/08/19e2ae577a696f81acf51fdcc0173e2c.pdf" target="_blank" rel="noopener">日本皮膚科学会・日本医真菌学会 皮膚真菌症診療ガイドライン 2025</a></p>
+<p class="link_line"><a href="https://www.jsmm.org/common/jjmm44-2_077.pdf" target="_blank" rel="noopener">脂漏性皮膚炎ー臨床症状と各種外用剤の治療効果ー</a></p>
+<p class="link_line"><a href="https://www.pmda.go.jp/PmdaSearch/iyakuDetail/470006_2655709N1053_2_03" target="_blank" rel="noopener">ニゾラールクリーム2% 電子添文（PMDA）</a></p>
+<p class="link_line"><a href="https://www.pmda.go.jp/PmdaSearch/iyakuDetail/130202_2655709Q1025_2_03" target="_blank" rel="noopener">ニゾラールローション2％ 電子添文（PMDA）</a></p>
+<p class="link_line"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13505676/" target="_blank" rel="noopener">Practical recommendations for seborrheic dermatitis management: An expert consensus（J Eur Acad Dermatol Venereol, 2026）</a></p>
+<p class="link_line"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/" target="_blank" rel="noopener">Seborrheic Dermatitis and Dandruff: A Comprehensive Review（J Clin Investig Dermatol, 2015）</a></p>
+</dd>
+<dt>（監修者情報）</dt>
+<dd>
+<p>小谷 和弘</p>
+<p class="link_line"><a href="/hello">海老名皮フ科クリニック 理事長・院長</a></p>
+<p>日本専門医機構認定皮膚科専門医<br class="only_smt">（旧：日本皮膚科学会認定皮膚科専門医）</p>
+<p>厚生労働省指定 麻酔科標榜医</p>
+<p>日本内科学会 認定内科医</p>
+</dd>
+</dl>
+<!--end div#contents--></div>
+<!--end div#inside_outside--></div>
